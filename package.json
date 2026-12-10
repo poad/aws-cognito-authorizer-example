@@ -4,7 +4,7 @@
   "devDependencies": {
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
-    "oxlint-plugin-awscdk": "^1.0.4"
+    "oxlint-plugin-awscdk": "^1.0.5"
   },
   "scripts": {
     "lint": "pnpm -r --if-present lint",
@@ -16,7 +16,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.28.0",
+      "version": "12.29.0",
       "onFail": "download"
     },
     "runtime": {
